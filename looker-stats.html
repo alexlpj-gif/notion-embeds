@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Looker Studio Stats</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: transparent;
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+    padding: 4px 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #F1EFE8;
+    border-radius: 10px;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+    min-height: 90px;
+  }
+
+  .card .big {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C2C2A;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    white-space: nowrap;
+  }
+
+  .card .small {
+    font-size: 12px;
+    color: #888780;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .card { background: #2C2C2A; }
+    .card .big { color: #F1EFE8; }
+    .card .small { color: #888780; }
+  }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card">
+      <div class="big">獨立建立</div>
+      <div class="small">從零到上線</div>
+    </div>
+    <div class="card">
+      <div class="big">3 業務部門</div>
+      <div class="small">POS／ENT／SMB</div>
+    </div>
+    <div class="card">
+      <div class="big">5 頁面</div>
+      <div class="small">多維度追蹤系統</div>
+    </div>
+    <div class="card">
+      <div class="big">MRR／ARR</div>
+      <div class="small">自動化計算邏輯</div>
+    </div>
+  </div>
+</body>
+</html>
