@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY BD Stats</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: transparent;
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+    padding: 4px 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #F1EFE8;
+    border-radius: 10px;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+    min-height: 90px;
+  }
+
+  .card .big {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C2C2A;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    white-space: nowrap;
+  }
+
+  .card .small {
+    font-size: 12px;
+    color: #888780;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .card { background: #2C2C2A; }
+    .card .big { color: #F1EFE8; }
+    .card .small { color: #888780; }
+  }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card">
+      <div class="big">獨立執行</div>
+      <div class="small">從分析到自動化</div>
+    </div>
+    <div class="card">
+      <div class="big">3 模組</div>
+      <div class="small">數據／研究／AI自動化</div>
+    </div>
+    <div class="card">
+      <div class="big">AI 自動化</div>
+      <div class="small">商家報告＋開發信生成</div>
+    </div>
+    <div class="card">
+      <div class="big">馬來西亞</div>
+      <div class="small">市場進入分析</div>
+    </div>
+  </div>
+</body>
+</html>
